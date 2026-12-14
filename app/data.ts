@@ -1,4 +1,4 @@
-export type Market = "Россия" | "США" | "Канада" | "Япония" | "Китай" | "Гонконг" | "Криптовалюты";
+export type Market = "Россия" | "США" | "Канада" | "Япония" | "Китай" | "Гонконг" | "Сингапур" | "Криптовалюты";
 
 export type PublicationKind = "brief" | "research" | "comment";
 

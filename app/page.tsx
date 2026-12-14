@@ -12,6 +12,7 @@ const markets: Array<"Все" | Market> = [
   "Япония",
   "Китай",
   "Гонконг",
+  "Сингапур",
   "Криптовалюты",
 ];
 
@@ -23,6 +24,7 @@ const coverageMarketOrder: Record<Market, number> = {
   Япония: 4,
   Гонконг: 5,
   Китай: 6,
+  Сингапур: 7,
 };
 
 export default function Home() {
@@ -228,11 +230,11 @@ export default function Home() {
         <div className="section-heading inverse">
           <div>
             <p className="eyebrow">02 / АНАЛИТИЧЕСКИЕ МАТЕРИАЛЫ</p>
-            <h2>Последние ресерчи</h2>
+            <h2>Аналитические материалы</h2>
           </div>
           <p>
-            Полные инвестиционные кейсы: от финансовой модели и драйверов до
-            рисков и технической картины.
+            Ресерчи, брифы и прогнозы перед отчетностью. Полные тексты
+            доступны по ссылкам на «Финам».
           </p>
         </div>
 
@@ -243,7 +245,7 @@ export default function Home() {
                 <span>{item.label}</span>
                 <time>{item.date}</time>
               </div>
-              <span className="research-number">0{index + 1}</span>
+              <span className="research-number">{String(index + 1).padStart(2, "0")}</span>
               <h3>{item.title}</h3>
               <p>{item.summary}</p>
               <a

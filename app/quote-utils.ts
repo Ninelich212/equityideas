@@ -24,7 +24,7 @@ export function targetValue(target: string) {
 
 export function upsideFromQuote(item: CoverageItem, quote?: Quote) {
   const target = targetValue(item.target);
-  if (!quote || target === null || quote.price <= 0) return null;
+  if (!quote || target === null || target <= 0 || quote.price <= 0) return null;
   return (target / quote.price - 1) * 100;
 }
 
@@ -45,7 +45,7 @@ export function upsideClass(value: number | null) {
 export function formatQuote(item: CoverageItem, quote?: Quote) {
   if (!quote) return "—";
   const formatted = quote.price.toLocaleString("ru-RU", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const prefix: Record<string, string> = { RUB: "₽", USD: "$", CAD: "C$", JPY: "¥", HKD: "HK$", CNY: "CNY " };
+  const prefix: Record<string, string> = { RUB: "₽", USD: "$", CAD: "C$", JPY: "¥", HKD: "HK$", CNY: "CNY ", SGD: "SGD " };
   return `${prefix[item.currencyCode ?? ""] ?? ""}${formatted}`;
 }
 

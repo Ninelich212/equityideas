@@ -15,6 +15,7 @@ const yahooSymbols = {
   "MSFT.O": "MSFT",
   "PANW.O": "PANW",
   "KOMP.K": "KOMP",
+  "STEL.SI": "Z74.SI",
   CRM: "CRM",
   "BITQ.K": "BITQ",
   "NTES.O": "NTES",
