@@ -101,7 +101,7 @@ export default function Home() {
             <a className="primary-button" href="#ideas">
               Открыть идеи <span>↓</span>
             </a>
-            <span className="as-of">Срез данных: 9 октября 2026</span>
+            <span className="as-of">Срез данных: 17 декабря 2026</span>
           </div>
         </div>
 
