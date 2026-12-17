@@ -94,6 +94,13 @@ if (!publications.some((item) => item.title === "CIBR — ИИ-бум подст
 type ArchiveItem = [date: string, kind: "research" | "brief" | "comment", label: string, title: string, slug: string, summary: string];
 
 const q4Archive: ArchiveItem[] = [
+  ["17.12.2026","brief","ETF / Бриф","KOMP: коррекция создает точку входа в инновации","komp-korrektsiya-sozdaet-tochku-vkhoda-v-innovatsii-20261217-1413","После снижения фонда от июньского максимума «Финам» подтвердил рейтинг «Покупать». Тезис опирается на инвестиции в новые технологии и их коммерциализацию."],
+  ["15.12.2026","comment","Обзор рынка","Мировые рынки испугались крепкого доллара","mirovye-rynki-ispugalis-krepkogo-dollara-20261215-1159","Укрепление доллара и сомнения в окупаемости вложений в ИИ давили на мировые рынки. В обзоре также разобрана динамика российского рынка."],
+  ["15.12.2026","research","Ресерч","IonQ — ставка на квантовый прорыв 2027 год","ionq--stavka-na-kvantovyy-proryv-2027-god-20261215-1045","Старт покрытия квантовых технологий: «Покупать» по IonQ с целью $47,32 на 12 месяцев. В фокусе коммерциализация квантовых вычислений и оценка относительно аналогов."],
+  ["14.12.2026","comment","Обзор рынка","На российском рынке отскок после распродаж","na-rossiyskom-rynke-otskok-posle-rasprodazh-20261214-1843","Российские акции отыграли часть пятничного снижения на фоне движения нефти и новостей саммита G20."],
+  ["08.12.2026","comment","Обзор рынка","Мировые рынки отскакивают после коррекции в понедельник","mirovye-rynki-otskakivayut-posle-korrektsii-v-ponedelnik-20261208-1153","После слабой сессии в США мировые площадки пытались восстановиться, а российские акции торговались разнонаправленно."],
+  ["07.12.2026","comment","Обзор рынка","Российский рынок вновь окрасился в красный","rossiyskiy-rynok-vnov-okrasilsya-v-krasnyy-20261207-1853","На российском рынке возобновилось снижение, а в США продолжились продажи акций полупроводниковых компаний."],
+  ["01.12.2026","comment","Обзор рынка","Мировые рынки восстанавливаются после ноябрьской коррекции","mirovye-rynki-vosstanavlivayutsya-posle-noyabrskoy-korrektsii-20261201-1157","Спрос на технологические акции поддержал восстановление мировых рынков, пока российский рынок оставался под давлением."],
   ["04.12.2026", "brief", "Бриф", "Salesforce — коррекция открывает возможности для покупки", "salesforce--korrektsiya-otkryvaet-vozmozhnosti-dlya-pokupki-20261204-1612", "Выручка и скорректированная прибыль на акцию превзошли ожидания; автор считает реакцию рынка чрезмерной."],
   ["03.12.2026", "brief", "Бриф", "Palo Alto — очень сильный бизнес, но дорогие акции", "palo-alto--ochen-silnyy-biznes-no-dorogie-aktsii-20261203-1340", "Рост выручки и контрактных обязательств усиливает кейс, но в оценке акций уже отражено многое."],
   ["01.12.2026", "brief", "Бриф", "АФК «Система» — снижение долга в фокусе", "afk-sistema--snizhenie-dolga-v-fokuse-20261201-1150", "Долг корпоративного центра снизился, но неполное раскрытие повышает неопределенность по чистому результату."],
@@ -162,7 +169,7 @@ apply("RTKM_p.MM", "rostelekom--tsifrovoy-biznes-uskorilsya-no-rentabelnost-pod-
 apply("CNRU.MM", "tsian-ozhidaem-rosta-finansovykh-pokazateley-po-itogam-iii-kvartala-2026-goda-20261116-1425", { rating: "Пересмотр", target: "—", status: "review", updated: "16.11.2026" });
 apply("MSFT.O", "microsoft--burnoe-razvitie-azure-prodolzhaetsya-20261030-0925", { rating: "Покупать", target: "$579,20", updated: "30.10.2026" });
 apply("GOOGL.O", "alphabet--silnyy-otchet-i-poyavivshiysya-apsayd-20261030-1522", { rating: "Покупать", target: "$352,41", updated: "30.10.2026" });
-apply("KOMP.K", "komp-etf--investitsii-v-innovatsii-rastut-na-pervyy-plan-vykhodit-okupaemost-20261021-1810", { rating: "Покупать", target: "$94,22", updated: "21.10.2026", research: material("komp-etf--investitsii-v-innovatsii-rastut-na-pervyy-plan-vykhodit-okupaemost-20261021-1810") });
+apply("KOMP.K", "komp-korrektsiya-sozdaet-tochku-vkhoda-v-innovatsii-20261217-1413", { rating: "Покупать", target: "$94,22", updated: "21.10.2026", research: material("komp-etf--investitsii-v-innovatsii-rastut-na-pervyy-plan-vykhodit-okupaemost-20261021-1810") });
 apply("PANW.O", "palo-alto--ochen-silnyy-biznes-no-dorogie-aktsii-20261203-1340", { rating: "Держать", target: "$330,10", updated: "16.11.2026" });
 apply("CRM", "salesforce--korrektsiya-otkryvaet-vozmozhnosti-dlya-pokupki-20261204-1612", { rating: "Покупать" });
 apply("7974.T", "nintendo--rost-pribyli-na-fone-zamedleniya-switch-2-20261106-1357");
@@ -180,3 +187,15 @@ if (!coverage.some((item) => item.ticker === "STEL.SI")) {
 }
 
 coverage.sort((a, b) => dateValue(b.updated) - dateValue(a.updated));
+
+if (!coverage.some((item) => item.ticker === "IONQ")) {
+  coverage.unshift({
+    ticker: "IONQ", company: "IonQ", market: "США",
+    sector: "Квантовые вычисления", rating: "Покупать", target: "$47,32",
+    updated: "15.12.2026", commentDate: "15.12.2026", currencyCode: "USD",
+    analyst: "Дмитрий Лозовой", assetClass: "Акции", companyCountry: "США",
+    exchangeCountry: "США", status: "active", summary: card("ionq--stavka-na-kvantovyy-proryv-2027-god-20261215-1045").summary,
+    research: material("ionq--stavka-na-kvantovyy-proryv-2027-god-20261215-1045"), note: material("ionq--stavka-na-kvantovyy-proryv-2027-god-20261215-1045"),
+  });
+  coverage.sort((a, b) => dateValue(b.updated) - dateValue(a.updated));
+}

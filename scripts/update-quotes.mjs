@@ -8,6 +8,7 @@ const yahooSymbols = {
   "BTC-USD": "BTC-USD",
   "ETH-USD": "ETH-USD",
   "ORCL.K": "ORCL",
+  IONQ: "IONQ",
   XLK: "XLK",
   "PINS.K": "PINS",
   "CIBR.O": "CIBR",
