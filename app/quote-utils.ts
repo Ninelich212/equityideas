@@ -28,9 +28,9 @@ export function upsideFromQuote(item: CoverageItem, quote?: Quote) {
   return (target / quote.price - 1) * 100;
 }
 
-export function formatUpside(value: number | null) {
+export function formatUpside(value: number | null, locale = "ru-RU") {
   if (value === null) return "—";
-  return `${value.toLocaleString("ru-RU", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
+  return `${value.toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 }
 
 export function displayTicker(ticker: string) {
@@ -42,15 +42,15 @@ export function upsideClass(value: number | null) {
   return value >= 0 ? "upside-positive" : "upside-negative";
 }
 
-export function formatQuote(item: CoverageItem, quote?: Quote) {
+export function formatQuote(item: CoverageItem, quote?: Quote, locale = "ru-RU") {
   if (!quote) return "—";
-  const formatted = quote.price.toLocaleString("ru-RU", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const formatted = quote.price.toLocaleString(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const prefix: Record<string, string> = { RUB: "₽", USD: "$", CAD: "C$", JPY: "¥", HKD: "HK$", CNY: "CNY ", SGD: "SGD " };
   return `${prefix[item.currencyCode ?? ""] ?? ""}${formatted}`;
 }
 
-export function formatQuoteDate(date: string | null) {
-  if (!date) return "последнее закрытие";
+export function formatQuoteDate(date: string | null, locale = "ru-RU") {
+  if (!date) return locale === "en-US" ? "last close" : "последнее закрытие";
   const parsed = new Date(date);
-  return Number.isNaN(parsed.getTime()) ? "последнее закрытие" : parsed.toLocaleDateString("ru-RU");
+  return Number.isNaN(parsed.getTime()) ? "последнее закрытие" : parsed.toLocaleDateString(locale);
 }
