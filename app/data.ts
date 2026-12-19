@@ -242,6 +242,7 @@ export type CoverageItem = {
   target: string;
   updated: string;
   commentDate?: string;
+  targetSource?: { date: string; url: string };
   potential?: string;
   tsr?: string;
   currencyCode?: string;

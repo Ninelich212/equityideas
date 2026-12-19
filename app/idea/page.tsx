@@ -57,6 +57,13 @@ function IdeaPageContent() {
           <strong>{content(item.rating)}</strong>
           <p>{t("Целевая цена", "Price target")}</p>
           <b>{localTarget(item.target, lang)}</b>
+          {item.targetSource && (
+            <small>
+              <a href={item.targetSource.url} target="_blank" rel="noreferrer">
+                {t("Цель в публикации от", "Target published on")} {localDate(item.targetSource.date, lang)} ↗
+              </a>
+            </small>
+          )}
           <div className="detail-returns">
             <span><small>{t("Текущая цена", "Current price")}</small>{quotesLoading ? "…" : formatQuote(item, quotes[item.ticker], locale)}</span>
             <span className={upsideClass(upsideFromQuote(item, quotes[item.ticker]))}><small>{t("Апсайд", "Implied upside")}</small>{formatUpside(upsideFromQuote(item, quotes[item.ticker]), locale)}</span>

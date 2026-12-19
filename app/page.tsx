@@ -207,7 +207,9 @@ export default function Home() {
                   </span>
                   <span className="target-price">
                     <b>{localTarget(idea.target, lang)}</b>
-                    <small>{t("оценка аналитика", "Analyst estimate")}</small>
+                    <small>{idea.targetSource
+                      ? `${t("цель от", "target from")} ${localDate(idea.targetSource.date, lang)}`
+                      : t("оценка аналитика", "Analyst estimate")}</small>
                   </span>
                   <span className={`potential-label ${upsideClass(upsideFromQuote(idea, quotes[idea.ticker]))}`}>
                     <b>{formatUpside(upsideFromQuote(idea, quotes[idea.ticker]), locale)}</b>

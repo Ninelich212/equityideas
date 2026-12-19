@@ -173,7 +173,13 @@ apply("KOMP.K", "komp-korrektsiya-sozdaet-tochku-vkhoda-v-innovatsii-20261217-14
 apply("PANW.O", "palo-alto--ochen-silnyy-biznes-no-dorogie-aktsii-20261203-1340", { rating: "Держать", target: "$330,10", updated: "16.11.2026" });
 apply("CRM", "salesforce--korrektsiya-otkryvaet-vozmozhnosti-dlya-pokupki-20261204-1612", { rating: "Покупать" });
 apply("7974.T", "nintendo--rost-pribyli-na-fone-zamedleniya-switch-2-20261106-1357");
-apply("6758.T", "sony--pribyl-uskoryaetsya-pered-vykhodom-gta-vi-20261106-1247", { rating: "Снижен", target: "—", updated: "06.11.2026" });
+apply("6758.T", "sony--pribyl-uskoryaetsya-pered-vykhodom-gta-vi-20261106-1247", {
+  rating: "Снижен", target: "¥4 514,39", updated: "06.11.2026",
+  targetSource: {
+    date: "20.10.2026",
+    url: `${finam}/finam-nazval-vykhod-gta-vi-katalizatorom-dlya-aktsiy-sony-20261020-1000/`,
+  },
+});
 
 if (!coverage.some((item) => item.ticker === "STEL.SI")) {
   coverage.push({
