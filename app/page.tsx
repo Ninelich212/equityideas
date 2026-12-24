@@ -28,7 +28,7 @@ const coverageMarketOrder: Record<Market, number> = {
   Сингапур: 7,
 };
 
-const snapshotBadge = <span className="as-of">Срез данных: 17 декабря 2026</span>;
+const snapshotBadge = <span className="as-of">Срез данных: 24 декабря 2026</span>;
 
 export default function Home() {
   const { lang, locale, t, content, internal } = useLanguage();
