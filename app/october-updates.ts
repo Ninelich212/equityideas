@@ -94,6 +94,8 @@ if (!publications.some((item) => item.title === "CIBR — ИИ-бум подст
 type ArchiveItem = [date: string, kind: "research" | "brief" | "comment", label: string, title: string, slug: string, summary: string];
 
 const q4Archive: ArchiveItem[] = [
+  ["24.12.2026","brief","Бриф","Oracle — хороший отчет при плохих ожиданиях","oracle--khoroshiy-otchet-pri-plokhikh-ozhidaniyakh-20261224-1411","Спрос на ИИ-инфраструктуру и рост облачной выручки поддерживают Oracle, однако высокая капиталоемкость и удорожание долга остаются ключевыми рисками."],
+  ["22.12.2026","comment","Обзор рынка","Мировые рынки двигаются разнонаправлено","mirovye-rynki-dvigayutsya-raznonapravleno-20261222-1200","Американский рынок восстановился при поддержке крупных технологических компаний, Европа росла, Азия преимущественно снижалась; российский рынок отыграл часть утренних потерь."],
   ["17.12.2026","brief","ETF / Бриф","KOMP: коррекция создает точку входа в инновации","komp-korrektsiya-sozdaet-tochku-vkhoda-v-innovatsii-20261217-1413","После снижения фонда от июньского максимума «Финам» подтвердил рейтинг «Покупать». Тезис опирается на инвестиции в новые технологии и их коммерциализацию."],
   ["15.12.2026","comment","Обзор рынка","Мировые рынки испугались крепкого доллара","mirovye-rynki-ispugalis-krepkogo-dollara-20261215-1159","Укрепление доллара и сомнения в окупаемости вложений в ИИ давили на мировые рынки. В обзоре также разобрана динамика российского рынка."],
   ["15.12.2026","research","Ресерч","IonQ — ставка на квантовый прорыв 2027 год","ionq--stavka-na-kvantovyy-proryv-2027-god-20261215-1045","Старт покрытия квантовых технологий: «Покупать» по IonQ с целью $47,32 на 12 месяцев. В фокусе коммерциализация квантовых вычислений и оценка относительно аналогов."],
@@ -171,6 +173,7 @@ apply("MSFT.O", "microsoft--burnoe-razvitie-azure-prodolzhaetsya-20261030-0925",
 apply("GOOGL.O", "alphabet--silnyy-otchet-i-poyavivshiysya-apsayd-20261030-1522", { rating: "Покупать", target: "$352,41", updated: "30.10.2026" });
 apply("KOMP.K", "komp-korrektsiya-sozdaet-tochku-vkhoda-v-innovatsii-20261217-1413", { rating: "Покупать", target: "$94,22", updated: "21.10.2026", research: material("komp-etf--investitsii-v-innovatsii-rastut-na-pervyy-plan-vykhodit-okupaemost-20261021-1810") });
 apply("PANW.O", "palo-alto--ochen-silnyy-biznes-no-dorogie-aktsii-20261203-1340", { rating: "Держать", target: "$330,10", updated: "16.11.2026" });
+apply("ORCL.K", "oracle--khoroshiy-otchet-pri-plokhikh-ozhidaniyakh-20261224-1411", { target: "$178,59", updated: "24.12.2026" });
 apply("CRM", "salesforce--korrektsiya-otkryvaet-vozmozhnosti-dlya-pokupki-20261204-1612", { rating: "Покупать" });
 apply("7974.T", "nintendo--rost-pribyli-na-fone-zamedleniya-switch-2-20261106-1357");
 apply("6758.T", "sony--pribyl-uskoryaetsya-pered-vykhodom-gta-vi-20261106-1247", {

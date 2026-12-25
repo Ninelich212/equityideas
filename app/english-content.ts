@@ -1,5 +1,9 @@
 // English translations for publicly displayed coverage and publications.
 export const englishContent: Record<string, string> = {
+  "Oracle — хороший отчет при плохих ожиданиях": "Oracle: Strong results against low expectations",
+  "Спрос на ИИ-инфраструктуру и рост облачной выручки поддерживают Oracle, однако высокая капиталоемкость и удорожание долга остаются ключевыми рисками.": "Demand for AI infrastructure and growing cloud revenue support Oracle, while high capital intensity and rising borrowing costs remain key risks.",
+  "Мировые рынки двигаются разнонаправлено": "Global markets move in different directions",
+  "Американский рынок восстановился при поддержке крупных технологических компаний, Европа росла, Азия преимущественно снижалась; российский рынок отыграл часть утренних потерь.": "US equities rebounded on gains in major technology shares, Europe rose, most Asian markets fell, and Russian equities pared early losses.",
   "США": "United States",
   "Квантовые вычисления": "Quantum computing",
   "Покупать": "Buy",
