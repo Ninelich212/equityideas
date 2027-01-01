@@ -1,5 +1,13 @@
 // English translations for publicly displayed coverage and publications.
 export const englishContent: Record<string, string> = {
+  "CIBR — киберугрозы растут, но рынок опережает прогнозы": "CIBR: Cyber threats are rising, but valuations are running ahead of expectations",
+  "Долгосрочный спрос на кибербезопасность силён, но цены уже опережают ожидания. Рейтинг «Держать» сохранён; цель повышена до $118,45.": "Long-term cybersecurity demand remains strong, but valuations have run ahead of expectations. Hold maintained; target raised to $118.45.",
+  "IonQ войдёт в индекс S&P MidCap 400": "IonQ to join the S&P MidCap 400",
+  "Включение IonQ в S&P MidCap 400 с 4 января может расширить круг инвесторов и повысить ликвидность. Рейтинг «Покупать» и цель $47,32 подтверждены.": "IonQ’s inclusion in the S&P MidCap 400 from January 4 could broaden the investor base and improve liquidity. Buy and the $47.32 target reaffirmed.",
+  "Мировые рынки завершают год умеренным ростом": "Global markets end the year with modest gains",
+  "Европейские и азиатские площадки восстанавливались после слабой сессии в США; российским акциям помогало закрытие коротких позиций перед праздниками.": "European and Asian markets recovered after a weak US session, while pre-holiday short covering supported Russian equities.",
+  "Российский рынок вновь перешел к снижению накануне праздников": "Russian equities resume their decline ahead of the holidays",
+  "Фиксация позиций перед праздниками и геополитический риск давили на российские акции. В США сохранялось давление из-за новых экспортных ограничений на ИИ-чипы.": "Year-end position closing and geopolitical risk weighed on Russian equities. US stocks remained under pressure from tighter AI chip export restrictions.",
   "Oracle — хороший отчет при плохих ожиданиях": "Oracle: Strong results against low expectations",
   "Спрос на ИИ-инфраструктуру и рост облачной выручки поддерживают Oracle, однако высокая капиталоемкость и удорожание долга остаются ключевыми рисками.": "Demand for AI infrastructure and growing cloud revenue support Oracle, while high capital intensity and rising borrowing costs remain key risks.",
   "Мировые рынки двигаются разнонаправлено": "Global markets move in different directions",

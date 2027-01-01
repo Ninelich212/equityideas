@@ -94,6 +94,10 @@ if (!publications.some((item) => item.title === "CIBR — ИИ-бум подст
 type ArchiveItem = [date: string, kind: "research" | "brief" | "comment", label: string, title: string, slug: string, summary: string];
 
 const q4Archive: ArchiveItem[] = [
+  ["29.12.2026","research","Ресерч","CIBR — киберугрозы растут, но рынок опережает прогнозы","cibr--kiberugrozy-rastut-no-rynok-operezhaet-prognozy-20261229-1646","Долгосрочный спрос на кибербезопасность силён, но цены уже опережают ожидания. Рейтинг «Держать» сохранён; цель повышена до $118,45."],
+  ["29.12.2026","comment","Комментарий","IonQ войдёт в индекс S&P MidCap 400","ionq-voydyot-v-indeks-sp-midcap-400-20261229-1601","Включение IonQ в S&P MidCap 400 с 4 января может расширить круг инвесторов и повысить ликвидность. Рейтинг «Покупать» и цель $47,32 подтверждены."],
+  ["29.12.2026","comment","Обзор рынка","Мировые рынки завершают год умеренным ростом","mirovye-rynki-zavershayut-god-umerennym-rostom-20261229-1209","Европейские и азиатские площадки восстанавливались после слабой сессии в США; российским акциям помогало закрытие коротких позиций перед праздниками."],
+  ["28.12.2026","comment","Обзор рынка","Российский рынок вновь перешел к снижению накануне праздников","rossiyskiy-rynok-vnov-pereshel-k-snizheniyu-nakanune-prazdnikov-20261228-1850","Фиксация позиций перед праздниками и геополитический риск давили на российские акции. В США сохранялось давление из-за новых экспортных ограничений на ИИ-чипы."],
   ["24.12.2026","brief","Бриф","Oracle — хороший отчет при плохих ожиданиях","oracle--khoroshiy-otchet-pri-plokhikh-ozhidaniyakh-20261224-1411","Спрос на ИИ-инфраструктуру и рост облачной выручки поддерживают Oracle, однако высокая капиталоемкость и удорожание долга остаются ключевыми рисками."],
   ["22.12.2026","comment","Обзор рынка","Мировые рынки двигаются разнонаправлено","mirovye-rynki-dvigayutsya-raznonapravleno-20261222-1200","Американский рынок восстановился при поддержке крупных технологических компаний, Европа росла, Азия преимущественно снижалась; российский рынок отыграл часть утренних потерь."],
   ["17.12.2026","brief","ETF / Бриф","KOMP: коррекция создает точку входа в инновации","komp-korrektsiya-sozdaet-tochku-vkhoda-v-innovatsii-20261217-1413","После снижения фонда от июньского максимума «Финам» подтвердил рейтинг «Покупать». Тезис опирается на инвестиции в новые технологии и их коммерциализацию."],
@@ -173,6 +177,7 @@ apply("MSFT.O", "microsoft--burnoe-razvitie-azure-prodolzhaetsya-20261030-0925",
 apply("GOOGL.O", "alphabet--silnyy-otchet-i-poyavivshiysya-apsayd-20261030-1522", { rating: "Покупать", target: "$352,41", updated: "30.10.2026" });
 apply("KOMP.K", "komp-korrektsiya-sozdaet-tochku-vkhoda-v-innovatsii-20261217-1413", { rating: "Покупать", target: "$94,22", updated: "21.10.2026", research: material("komp-etf--investitsii-v-innovatsii-rastut-na-pervyy-plan-vykhodit-okupaemost-20261021-1810") });
 apply("PANW.O", "palo-alto--ochen-silnyy-biznes-no-dorogie-aktsii-20261203-1340", { rating: "Держать", target: "$330,10", updated: "16.11.2026" });
+apply("CIBR.O", "cibr--kiberugrozy-rastut-no-rynok-operezhaet-prognozy-20261229-1646", { rating: "Держать", target: "$118,45", updated: "29.12.2026", research: material("cibr--kiberugrozy-rastut-no-rynok-operezhaet-prognozy-20261229-1646") });
 apply("ORCL.K", "oracle--khoroshiy-otchet-pri-plokhikh-ozhidaniyakh-20261224-1411", { target: "$178,59", updated: "24.12.2026" });
 apply("CRM", "salesforce--korrektsiya-otkryvaet-vozmozhnosti-dlya-pokupki-20261204-1612", { rating: "Покупать" });
 apply("7974.T", "nintendo--rost-pribyli-na-fone-zamedleniya-switch-2-20261106-1357");
@@ -208,3 +213,5 @@ if (!coverage.some((item) => item.ticker === "IONQ")) {
   });
   coverage.sort((a, b) => dateValue(b.updated) - dateValue(a.updated));
 }
+
+apply("IONQ", "ionq-voydyot-v-indeks-sp-midcap-400-20261229-1601");
